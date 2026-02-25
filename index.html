@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio with Scroll Animation</title>
+
+<!-- AOS Animation Library -->
+
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f2027;
+  color:white;
+}
+
+/* ===== HOME ===== */
+.home{
+  height:100vh;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1492724441997-5dc865305da7') no-repeat center/cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.home h1{
+  font-size:50px;
+}
+
+.home p{
+  margin-top:10px;
+  font-size:20px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 30px;
+  background:linear-gradient(45deg,#ff512f,#dd2476);
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+/* ===== ABOUT ===== */
+.about{
+  padding:80px 10%;
+
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1492724441997-5dc865305da7') no-repeat center/cover;
+
+}
+
+.container{
+  display:flex;
+  align-items:center;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.about img{
+  width:300px;
+  border-radius:15px;
+}
+
+.info-box{
+  margin-top:20px;
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.info-box div{
+  background:#1c1c1c;
+  padding:10px 15px;
+  border-radius:10px;
+}
+
+/* ===== SKILLS ===== */
+.skills{
+  padding:80px 10%;
+  text-align:center;
+
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1492724441997-5dc865305da7') no-repeat center/cover;
+
+}
+
+.skill{
+  margin:20px 0;
+  text-align:left;
+}
+
+.bar{
+  background:#333;
+  height:10px;
+  border-radius:10px;
+}
+
+.bar span{
+  display:block;
+  height:100%;
+  background:linear-gradient(45deg,#00c6ff,#0072ff);
+  border-radius:10px;
+}
+
+/* ===== PROJECTS ===== */
+.projects{
+  padding:80px 10%;
+  text-align:center;
+
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1492724441997-5dc865305da7') no-repeat center/cover;
+
+}
+
+.project-container{
+  display:flex;
+  gap:30px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-top:40px;
+}
+
+.card{
+  background:#1c1c1c;
+  padding:15px;
+  border-radius:15px;
+  width:300px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* ===== CONTACT ===== */
+.contact{
+  padding:80px 10%;
+  text-align:center;
+
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1492724441997-5dc865305da7') no-repeat center/cover;
+
+}
+
+form{
+  max-width:500px;
+  margin:40px auto 0;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input, textarea{
+  padding:12px;
+  border:none;
+  border-radius:8px;
+}
+
+button{
+  padding:12px;
+  background:linear-gradient(45deg,#ff512f,#dd2476);
+  border:none;
+  color:white;
+  border-radius:25px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .home h1{
+    font-size:32px;
+  }
+  .container{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<section class="home">
+  <div>
+    <h1 data-aos="fade-down">Welcome to My Portfolio</h1>
+    <p data-aos="fade-up" data-aos-delay="200">Creative Developer & Designer</p>
+    <a href="#about" class="btn" data-aos="zoom-in" data-aos-delay="400">Scroll Down</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div data-aos="fade-right">
+     
+<img src="C:\Users\JCLAB-19\Downloads\WhatsApp Image 2026-02-25 at 13.57.17.jpeg"width="500"height="400">
+
+    </div>
+    <div data-aos="fade-left">
+      <h2>About Me</h2>
+      <p>I am a passionate developer who loves creating interactive websites with smooth animations and modern UI.</p>
+      <div class="info-box">
+        <div>Experience: 5+ Years</div>
+        <div>Education: Computer Science</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills">
+  <h2 data-aos="fade-up">My Skills</h2>
+
+  <div class="skill" data-aos="fade-right">
+    <p>HTML / CSS</p>
+    <div class="bar"><span style="width:90%"></span></div>
+  </div>
+
+  <div class="skill" data-aos="fade-right" data-aos-delay="200">
+    <p>JavaScript</p>
+    <div class="bar"><span style="width:85%"></span></div>
+  </div>
+
+  <div class="skill" data-aos="fade-right" data-aos-delay="400">
+    <p>React</p>
+    <div class="bar"><span style="width:80%"></span></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects">
+  <h2 data-aos="fade-up">My Projects</h2>
+
+  <div class="project-container">
+    <div class="card" data-aos="zoom-in">
+      <img src="https://via.placeholder.com/300x200">
+      <h3>E-Commerce Website</h3>
+    </div>
+
+    <div class="card" data-aos="zoom-in" data-aos-delay="200">
+      <img src="https://via.placeholder.com/300x200">
+      <h3>Portfolio Website</h3>
+    </div>
+
+    <div class="card" data-aos="zoom-in" data-aos-delay="400">
+      <img src="https://via.placeholder.com/300x200">
+      <h3>Mobile App Design</h3>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2 data-aos="fade-up">Contact Me</h2>
+
+  <form data-aos="fade-up" data-aos-delay="200">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+
+
+  </a>
+</div>
+
+  </form>
+</section>
+
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({
+  duration:1200,
+  once:true
+});
+</script>
+
+</body>
+</html>
